@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0344-reverse-string) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0779-k-th-symbol-in-grammar) |
@@ -393,4 +396,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/bhavyagupta27/Bhavya-leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
